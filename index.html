@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment Redirect</title>
+    <script>
+        const rand = Math.random(); // 0에서 1 사이의 난수 생성
+        if (rand < 0.5) {
+            // 50% 확률로 첫 번째 설문지(실험군)로 이동
+            window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSfNI89HRNFgu9h5TRldi_y-kWq1R0rUbR36M6wUFPXrRZidMA/viewform"; // 실제 링크로 수정
+        } else {
+            // 50% 확률로 두 번째 설문지(대조군)로 이동
+            window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSeTQW0C7-JoH7Gm8-t0i03GfVFS53YkJZceW_xkPOQF087r5g/viewform"; // 실제 링크로 수정
+        }
+    </script>
+</head>
+<body>
+    <p>Redirecting...</p>
+</body>
+</html>
